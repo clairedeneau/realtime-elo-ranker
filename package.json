@@ -1,0 +1,26 @@
+{
+  "name": "realtime-elo-ranker",
+  "version": "1.0.1",
+  "description": "",
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "scripts": {
+    "apps:client:dev": "pnpm run --filter ./apps/realtime-elo-ranker-client dev",
+    "apps:api-mock:start": "pnpm run --filter ./apps/realtime-elo-ranker-api-mock start",
+    "apps:server:dev": "pnpm run --filter ./apps/realtime-elo-ranker-server dev",
+    "libs:ui:build": "pnpm run --filter ./libs/ui build",
+    "libs:ui:test": "pnpm run --filter ./libs/ui test",
+    "docs:swagger:start": "pnpm run --filter ./docs/swagger start"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "^11.0.16",
+    "generate-react-cli": "catalog:",
+    "motion": "catalog:",
+    "next": "catalog:",
+    "typescript": "catalog:"
+  },
+  "dependencies": {
+    "@nestjs/event-emitter": "^3.0.1"
+  }
+}
